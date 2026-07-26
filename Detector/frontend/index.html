@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>AI vs REAL Image Detection</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav class="navbar">
+
+    <div class="logo-section">
+      <i class="fa-solid fa-robot"></i>
+      <h2>AI vs REAL Image Detection</h2>
+    </div>
+
+    <div class="nav-links">
+      <a href="#">App</a>
+      <a href="#">Files</a>
+      <a href="#">Community</a>
+    </div>
+
+  </nav>
+
+  <!-- MAIN -->
+
+  <div class="main-container">
+
+    <!-- LEFT -->
+
+    <div class="left-section">
+
+      <div class="preview-container">
+
+        <!-- DEFAULT -->
+
+        <div class="default-preview" id="defaultPreview">
+
+          <i class="fa-solid fa-robot ai-icon"></i>
+
+          <h2>AI Image Detection</h2>
+
+          <p>Upload an image to preview</p>
+
+        </div>
+
+        <!-- IMAGE -->
+
+        <img id="previewImage" alt="Preview Image">
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+
+    <div class="right-section">
+
+      <div class="small-robot">
+        <i class="fa-solid fa-robot"></i>
+      </div>
+
+      <p class="upload-text">
+        Please upload the image
+      </p>
+
+      <!-- UPLOAD -->
+
+      <div class="upload-box">
+
+        <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+
+        <h3>Drag and Drop File Here</h3>
+
+        <p>PNG, JPG, JPEG</p>
+
+        <input type="file" id="fileInput" hidden>
+
+        <button id="browseBtn">
+          Browse Files
+        </button>
+
+      </div>
+
+      <!-- MODEL -->
+
+      <div class="model-section">
+
+        <label>Choose a model</label>
+
+        <select id="modelSelect">
+
+          <option value="" disabled selected>
+            Select model
+          </option>
+
+          <option value="Resnet">
+            Resnet
+          </option>
+
+          <option value="EfficientNet">
+            EfficientNet
+          </option>
+
+        </select>
+
+      </div>
+
+      <!-- BUTTON -->
+
+      <button class="detect-btn" id="detectBtn">
+        Detect Image
+      </button>
+
+      <!-- RESULT -->
+
+      <div class="result-box" id="resultBox">
+
+        <h2 id="predictionText"></h2>
+
+        <p id="fakeConfidence"></p>
+
+        <p id="realConfidence"></p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
